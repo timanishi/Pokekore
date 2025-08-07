@@ -1,0 +1,296 @@
+[
+  {
+    "id": "SV5K-001",
+    "localId": "001",
+    "name": "ロゼリア",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/001"
+  },
+  {
+    "id": "SV5K-002",
+    "localId": "002",
+    "name": "ロズレイド",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/002"
+  },
+  {
+    "id": "SV5K-003",
+    "localId": "003",
+    "name": "ナエトル",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/003"
+  },
+  {
+    "id": "SV5K-004",
+    "localId": "004",
+    "name": "ハヤシガメ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/004"
+  },
+  {
+    "id": "SV5K-005",
+    "localId": "005",
+    "name": "ドダイトスex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/005"
+  },
+  {
+    "id": "SV5K-006",
+    "localId": "006",
+    "name": "シェイミ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/006"
+  },
+  {
+    "id": "SV5K-007",
+    "localId": "007",
+    "name": "モンメン",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/007"
+  },
+  {
+    "id": "SV5K-008",
+    "localId": "008",
+    "name": "エルフーン",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/008"
+  },
+  {
+    "id": "SV5K-009",
+    "localId": "009",
+    "name": "クイタラン",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/009"
+  },
+  {
+    "id": "SV5K-010",
+    "localId": "010",
+    "name": "ヤクデ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/010"
+  },
+  {
+    "id": "SV5K-011",
+    "localId": "011",
+    "name": "マルヤクデ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/011"
+  },
+  {
+    "id": "SV5K-012",
+    "localId": "012",
+    "name": "ウガツホムラex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/012"
+  },
+  {
+    "id": "SV5K-013",
+    "localId": "013",
+    "name": "ワニノコ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/013"
+  },
+  {
+    "id": "SV5K-014",
+    "localId": "014",
+    "name": "アリゲイツ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/014"
+  },
+  {
+    "id": "SV5K-015",
+    "localId": "015",
+    "name": "オーダイル",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/015"
+  },
+  {
+    "id": "SV5K-016",
+    "localId": "016",
+    "name": "キバニア",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/016"
+  },
+  {
+    "id": "SV5K-017",
+    "localId": "017",
+    "name": "サメハダー",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/017"
+  },
+  {
+    "id": "SV5K-018",
+    "localId": "018",
+    "name": "ケルディオ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/018"
+  },
+  {
+    "id": "SV5K-019",
+    "localId": "019",
+    "name": "ユキハミ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/019"
+  },
+  {
+    "id": "SV5K-020",
+    "localId": "020",
+    "name": "モスノウ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/020"
+  },
+  {
+    "id": "SV5K-021",
+    "localId": "021",
+    "name": "ウミディグダ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/021"
+  },
+  {
+    "id": "SV5K-063",
+    "localId": "063",
+    "name": "なかよしポフィン",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/063"
+  },
+  {
+    "id": "SV5K-074",
+    "localId": "074",
+    "name": "ドーミラー",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/074"
+  },
+  {
+    "id": "SV5K-075",
+    "localId": "075",
+    "name": "ランクルス",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/075"
+  },
+  {
+    "id": "SV5K-076",
+    "localId": "076",
+    "name": "ハバタクカミ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/076"
+  },
+  {
+    "id": "SV5K-077",
+    "localId": "077",
+    "name": "ジーランス",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/077"
+  },
+  {
+    "id": "SV5K-078",
+    "localId": "078",
+    "name": "バンバドロ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/078"
+  },
+  {
+    "id": "SV5K-079",
+    "localId": "079",
+    "name": "アーボック",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/079"
+  },
+  {
+    "id": "SV5K-080",
+    "localId": "080",
+    "name": "ゴース",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/080"
+  },
+  {
+    "id": "SV5K-081",
+    "localId": "081",
+    "name": "ペラップ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/081"
+  },
+  {
+    "id": "SV5K-082",
+    "localId": "082",
+    "name": "チラーミィ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/082"
+  },
+  {
+    "id": "SV5K-083",
+    "localId": "083",
+    "name": "チラチーノ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/083"
+  },
+  {
+    "id": "SV5K-084",
+    "localId": "084",
+    "name": "ドダイトスex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/084"
+  },
+  {
+    "id": "SV5K-085",
+    "localId": "085",
+    "name": "ウガツホムラex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/085"
+  },
+  {
+    "id": "SV5K-086",
+    "localId": "086",
+    "name": "ウネルミナモex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/086"
+  },
+  {
+    "id": "SV5K-087",
+    "localId": "087",
+    "name": "ウミトリオex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/087"
+  },
+  {
+    "id": "SV5K-088",
+    "localId": "088",
+    "name": "ゲンガーex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/088"
+  },
+  {
+    "id": "SV5K-089",
+    "localId": "089",
+    "name": "タケルライコex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/089"
+  },
+  {
+    "id": "SV5K-090",
+    "localId": "090",
+    "name": "探検家の先導",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/090"
+  },
+  {
+    "id": "SV5K-091",
+    "localId": "091",
+    "name": "ビワ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/091"
+  },
+  {
+    "id": "SV5K-092",
+    "localId": "092",
+    "name": "マツバの確信",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/092"
+  },
+  {
+    "id": "SV5K-093",
+    "localId": "093",
+    "name": "ウガツホムラex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/093"
+  },
+  {
+    "id": "SV5K-094",
+    "localId": "094",
+    "name": "ウネルミナモex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/094"
+  },
+  {
+    "id": "SV5K-095",
+    "localId": "095",
+    "name": "タケルライコex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/095"
+  },
+  {
+    "id": "SV5K-096",
+    "localId": "096",
+    "name": "ビワ",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/096"
+  },
+  {
+    "id": "SV5K-097",
+    "localId": "097",
+    "name": "マツバの確信",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/097"
+  },
+  {
+    "id": "SV5K-098",
+    "localId": "098",
+    "name": "ウガツホムラex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/098"
+  },
+  {
+    "id": "SV5K-099",
+    "localId": "099",
+    "name": "ウネルミナモex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/099"
+  },
+  {
+    "id": "SV5K-100",
+    "localId": "100",
+    "name": "タケルライコex",
+    "image": "https://assets.tcgdex.net/ja/SV/SV5K/100"
+  }
+]
